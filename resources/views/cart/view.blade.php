@@ -15,14 +15,13 @@
 
                     <div class="flex justify-center mb-2 gap-3">
                         <a href="{{ route("tienda") }}"
-                            class="bg-green-800 hover:bg-green-900 text-gray-100 rounded-lg shadow-lg transition duration-300 transform hover:scale-105 p-2">Añadir
+                            class="bg-green-800 hover:bg-green-900 text-gray-100 rounded-lg shadow-lg transition duration-300 transform hover:scale-105 p-3 font-semibold">Añadir
                             más</a>
 
                         <form action="{{ route('cart.checkout') }}" method="POST">
                             @csrf
                             <button type="submit"
-                                class="bg-red-800 hover:bg-red-900 text-gray-100 rounded-lg shadow-lg transition duration-300 transform hover:scale-105 p-2">Finalizar
-                                pedido</button>
+                                class="bg-red-800 hover:bg-red-900 text-gray-100 rounded-lg shadow-lg transition duration-300 transform hover:scale-105 py-3 px-5 font-semibold">Finalizar</button>
                         </form>
                     </div>
                 @endif

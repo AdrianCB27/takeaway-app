@@ -281,16 +281,15 @@
             class="bg-white/90 backdrop-blur-md rounded-lg shadow-2xl p-6 w-full max-w-xs relative border border-red-800/40">
             <span class="close-button absolute top-2 right-2 text-gray-400 hover:text-red-700 text-2xl cursor-pointer"
                 onclick="closeModal()">&times;</span>
-            <h2 id="modal-product-name" class="text-lg font-semibold mb-2 text-center text-red-800"></h2>
+            <h2 id="modal-product-name" class="text-xl font-semibold mb-2 text-center text-black italic"></h2>
 
             <!-- Control de cantidad con botones -->
             <div class="flex items-center justify-center gap-2 mt-4">
-                <label for="quantity" class="block text-sm font-medium text-gray-700">Cantidad:</label>
                 <div class="flex items-center space-x-2">
                     <button onclick="decreaseQuantity()"
                         class="bg-red-800 text-white rounded-full w-8 h-8 flex items-center justify-center text-xl font-bold transition duration-200 hover:bg-red-700">-</button>
                     <input disabled type="number" id="quantity" name="quantity" min="1" max="9" value="1"
-                        class="w-12 text-center rounded border-gray-300 focus:border-red-600 focus:ring-red-600 px-1 py-1 text-2xl"
+                        class="w-12 text-center rounded border-gray-300 focus:border-red-600 focus:ring-red-600 px-1 py-1 text-2xl text-green-800 font-semibold"
                         oninput="updatePrice()">
                     <button onclick="increaseQuantity()"
                         class="bg-red-800 text-white rounded-full w-8 h-8 flex items-center justify-center text-xl font-bold transition duration-200 hover:bg-red-700">+</button>
@@ -298,7 +297,7 @@
             </div>
 
             <p class="mt-4 text-center">
-                Precio total: <span id="total-price" class="font-bold text-lg text-blue-600"></span>
+                <span id="total-price" class="font-bold text-lg text-black"></span>
             </p>
 
             <!-- Botones de acción -->
