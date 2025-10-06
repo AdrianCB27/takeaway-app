@@ -13,7 +13,11 @@
                 </div>
                 @if ($cartItems->isNotEmpty())
 
-                    <div class="flex justify-center mb-2">
+                    <div class="flex justify-center mb-2 gap-3">
+                        <a href="{{ route("tienda") }}"
+                            class="bg-green-800 hover:bg-green-900 text-gray-100 rounded-lg shadow-lg transition duration-300 transform hover:scale-105 p-2">Añadir
+                            más</a>
+
                         <form action="{{ route('cart.checkout') }}" method="POST">
                             @csrf
                             <button type="submit"

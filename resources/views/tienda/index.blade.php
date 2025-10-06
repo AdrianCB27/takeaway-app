@@ -302,20 +302,20 @@
             </p>
 
             <!-- Botones de acción -->
-            <div class="flex justify-between items-center mt-6 space-x-2 w-full">
+            <div class="flex justify-center items-center mt-6 space-x-2 w-full">
                 <!-- Botón "Seguir comprando" -->
-                <button
+             <!--   <button
                     class="flex-1 bg-green-900 text-white text-lg px-3 py-2 rounded-lg font-semibold transition duration-200 hover:bg-green-800"
                     onclick="addToCart(true)">
                     Añadir más productos
-                </button>
+                </button> -->
 
                 <!-- Botón "Finalizar" -->
                 <form id="checkoutForm" action="{{ route('cart.view') }}" method="get">
                     @csrf
                     <button type="button" onclick="finalizarPedido()"
-                        class=" py-5  px-4 bg-red-800 hover:bg-red-900 text-gray-100 text-lg rounded-lg shadow-lg transition duration-300 transform hover:scale-105  font-semibold">
-                        Ir a finalizar
+                        class=" py-3  px-4 bg-red-800 hover:bg-red-900 text-gray-100 text-lg rounded-lg shadow-lg transition duration-300 transform hover:scale-105 font-semibold">
+                        Confirmar cantidad
                     </button>
                 </form>
 
