@@ -21,7 +21,7 @@
                         <form action="{{ route('cart.checkout') }}" method="POST">
                             @csrf
                             <button type="submit"
-                                class="bg-red-800 hover:bg-red-900 text-gray-100 rounded-lg shadow-lg transition duration-300 transform hover:scale-105 py-3 px-5 font-semibold">Finalizar</button>
+                                class="bg-red-800 hover:bg-red-900 text-gray-100 rounded-lg shadow-lg transition duration-300 transform hover:scale-105 py-3 px-5 font-semibold">&nbsp;Finalizar&nbsp;</button>
                         </form>
                     </div>
                 @endif
