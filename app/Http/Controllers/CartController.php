@@ -20,8 +20,9 @@ class CartController extends Controller
         $cartItems = CartItem::with('product')
             ->where('user_id', Auth::id())
             ->get();
+            $settings = DB::table('settings')->first();
 
-        return view('cart.view', ['cartItems' => $cartItems])->with('success', session('success'))->with('error', session('error'));
+        return view('cart.view', ['cartItems' => $cartItems,"settings"=>$settings])->with('success', session('success'))->with('error', session('error'));
     }
 
     /**
