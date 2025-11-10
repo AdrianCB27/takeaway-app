@@ -415,7 +415,7 @@
             addToCart(false).then(() => {
                 setTimeout(() => {
                     form.submit();
-                }, 1200);
+                }, 400);
             });
         }
 
